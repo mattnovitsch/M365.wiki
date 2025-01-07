@@ -176,6 +176,12 @@ Since we are denying all by default the only piece, we want to allow is what mee
 
 12. Apply scope tags and assign to your groups (I recommend a test group if at all possible).
 
+### Gotchas
+Printing is handled a bit differently than I was expecting, my expectation was that we would not be able to print at all. However, if you are blocking file print, it will allow you to print the file but nothing is in the file and it gives you a warning about the file.
+
+![image](https://github.com/user-attachments/assets/66de3ab2-9545-4a1a-a15b-c2e587f934aa)
+
+For printing to a physical printer, it will sent the print job to the print spooler but then block it from going to the printer itself. I was testing with no paper in my printer so I wouldn't waste paper but that broke the process. Once I tried using the printer like normal the control did what it was supposed to do. 
 
 ## Reference
 * [ Configuration/DefaultEnforcement](https://learn.microsoft.com/en-us/windows/client-management/mdm/defender-csp?WT.mc_id=Portal-fx#configurationdefaultenforcement)
