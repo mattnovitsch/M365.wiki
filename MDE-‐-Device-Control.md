@@ -91,8 +91,94 @@ Before
 After
 ![image](https://github.com/user-attachments/assets/e671dd18-a014-40dc-bb1a-9eafe1f275de)
 
+## Allowing specific USB devices
+
+### Gathering data
+From what I have experience with customers and the third-party products they use there are two main ways to allow very specific devices. First one is by the device serial number and the second one is by deviceinstanceid. Both have some challenges so you might have to use both or switch between them depending on the peripheral you are plugging in. For example, I have USB stick that I got from a vendor conference, but I can't use serial number as its not in the correct format. 
+
+We can check the serial numbers a couple different ways. I prefer PowerShell. Using the cmdlet below you can pull serial numbers for disks connected to your system.
+
+`get-disk`
+
+Disk 0 is my hard drive but disk 1 is the usb stick. You can see the serial number looks odd, to short to be something useful.
+![image](https://github.com/user-attachments/assets/6d76e984-3954-4d1c-9ac3-b2d037ad6763)
+
+If you see the serial number looks funny to you like 4-5 characters long, then you probably want to switch to DeviceInstancePath. Open Device manager and find Universal Serial Bus Controllers. You will see a device in the list called USB Mass Storage Device, that will be your USB stick. Please note if you have more than one plugged in to grab the correct one. Right click on that device and select properties. Select the Details tab and find the Device Instance Path Property. The value there is what we can use also.
+
+![image](https://github.com/user-attachments/assets/f42a584a-d012-4974-82af-2cd025d3da72)
+
+There is one more option you can use. If you don't have access to the device and have Defender for Endpoint deployed in at least a passive mode state, then you can run a KQL to get the data. Navigate to [Defender XDR](https://security.microsoft.com) then Hunting and Advanced Hunting.
+
+`DeviceEvents
+| where ActionType == "PnpDeviceBlocked" or ActionType == "PnpDeviceAllowed"
+| extend parsed=parse_json(AdditionalFields)
+| extend MediaClassGuid = tostring(parsed.ClassGuid)
+| extend MediaInstanceId = tostring(parsed.DeviceInstanceId)
+| extend MediaDeviceId = tostring(parsed.MatchingDeviceId)
+| where DeviceName contains "Yourdevicenamehere"
+| project Timestamp , DeviceId, DeviceName, ActionType, MediaClassGuid, MediaDeviceId, MediaInstanceId, AdditionalFields
+| order by Timestamp desc`
+
+![image](https://github.com/user-attachments/assets/7b1fa544-88f1-471c-aca2-f74dae95045c)
+
+
+### Steps
+1. Navigate to Endpoint Security > Attack Surface Reduction > Reusable Settings then click Add.
+2. Click Add then Removable Storage.
+3. Depending on what you are allowing off of serial or deviceinstancepath. We will use deviceinstancepath for this example.
+
+![image](https://github.com/user-attachments/assets/4d468662-c291-48e3-b077-1427e1d34c35)
+
+4. Add as many as you want/need to exclude from being blocked. 
+5. Under policies, click Create policy and select Windows for the platform and Device Control under the profile.
+6. Under Configuration Settings, scroll down to Device Control and click Add. Give the policy a name.
+7. Click on "+ Set reusable settings" and find your reusable setting(s) we created in previous steps (don't forget to scroll down and save). 
+8. Click Entry, we want to click Add which will create an allow entry. Under Access Mask, allow the setting(s) you want for this peripheral.
+![image](https://github.com/user-attachments/assets/c46ff7ba-7924-446f-9bc9-dd8f9df8bc81)
+
+9. Once you are done adding all your peripherals then you can apply scope tags and assign to your groups (I recommend a test group if at all possible).
+
+## Allowing Printers
+For Printers there are several different options. The following are the catagories for the printers:
+
+* USB
+* Corporate
+* Network
+* Universal
+* File
+* Custom
+* Local
+
+Since we are denying all by default the only piece, we want to allow is what meets your requirements. For several of my customers, I have been asked to block all printing except File and Corporate printing. This would prevent remote users from printing sensitive data at home or anywhere else they might be. For this example, we are just going to allow File and Corporate printing.
+
+1. Navigate to Endpoint Security > Attack Surface Reduction > Reusable Settings then click Add.
+2. Click Add then give you setting a name. For this example it will be called "Allow Printers - File and Corporate"
+3. Click Add under configuration settings then select Printer device.
+4. Configure PrinterConnectionID with File and put File in the name.
+
+![image](https://github.com/user-attachments/assets/ce57edd3-1f84-4655-b1e3-869cbfcce899)
+
+5. Repeat steps 3-4 for Corporate printers.
+
+![image](https://github.com/user-attachments/assets/427b7295-d544-4124-8550-00a878a7b464)
+
+6. Under policies, click Create policy and select Windows for the platform and Device Control under the profile.
+7. Give the policy a name, for example "Allow Printers"
+8. Under Configuration Settings, scroll down to Device Control and click Add.
+9. Give the setting a name, I used "Allow File and Corporate Printers".
+10. Click on "+ Set reusable settings" and find your reusable setting(s) we created in previous steps (don't forget to scroll down and save). 
+
+![image](https://github.com/user-attachments/assets/12432a68-5a2b-43cb-b1ea-97b06a8a4231)
+
+11. Click Entry, we want to click Add which will create an allow entry. Under Access Mask, allow the setting Print.
+
+![image](https://github.com/user-attachments/assets/e5980804-bc9a-4126-9526-031ee3acc608)
+
+12. Apply scope tags and assign to your groups (I recommend a test group if at all possible).
+
 
 ## Reference
 * [ Configuration/DefaultEnforcement](https://learn.microsoft.com/en-us/windows/client-management/mdm/defender-csp?WT.mc_id=Portal-fx#configurationdefaultenforcement)
 * [WPD Devices](https://learn.microsoft.com/en-us/windows/win32/windows-portable-devices)
 * [Deploy and manage device control in Microsoft Defender for Endpoint with Microsoft Intune](https://learn.microsoft.com/en-us/defender-endpoint/device-control-deploy-manage-intune#defining-settings-with-oma-uri)
+* [Device control policy sample: Deny access to all non-approved devices](https://github.com/microsoft/mdatp-devicecontrol/blob/main/deployable%20examples/removable_media_v2/windows/devicecontrol/Deny%20access%20to%20all%20non-approved%20devices.md#intune-ux)
