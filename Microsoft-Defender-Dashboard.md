@@ -1,5 +1,5 @@
 # Summary
-I’ve been working with Microsoft Defender for Endpoints for about a month with my customers as it has suddenly been a very hot topic for them. Since I have only read about it and not had any hands on experience I figured it was time to throw it up in my lab. It was deployed, great now what? I then started to pull data from the API and created several pages off the system. This dashboard will provide you with your endpoint health status in the security portal, provide you with CVE vulnerabilities, and provide you with details on threats per endpoint. This information is pulled directly from the Microsoft Security API for your tenant.  The pages include:
+This dashboard will provide you with your endpoint health status in the security portal, provide you with CVE vulnerabilities, and provide you with details on threats per endpoint. This information is pulled directly from the Microsoft Security API for your tenant.  The pages include:
 
 * ATP-Overview
 * ATP- Application Inventory
@@ -19,7 +19,7 @@ I’ve been working with Microsoft Defender for Endpoints for about a month with
 ## Prerequisites
 * PowerBI Desktop x64 or Power BI Report Server
 * Power BI Pro License (if you want to publish for others in your organization to see)
-* [MDE Dashboard](https://github.com/mattnovitsch/M365/tree/main/MDE/MDEDashboard.pbit)
+* [Defender Dashboard](https://github.com/mattnovitsch/M365/blob/main/MDE/DefenderDashboard.pbit)
 * [Turn on Diagnostic Settings(optional)](https://github.com/mattnovitsch/M365/wiki/Turn-on-Azure-AD-logs) 
 
 ## Steps
