@@ -15,4 +15,4 @@ Turn on Azure AD Logs for reporting data.
 ![](https://github.com/mattnovitsch/M365/blob/main/MDE/AADLogs4.jpg) 
 7. Ease SigninLogs and double click on AADNonInteractiveUserSigninLogs, then click Export then Export to Power BI (M query).
 ![](https://github.com/mattnovitsch/M365/blob/main/MDE/AADLogs5.jpg) 
-8. The PowerBIQuery.txt files can be used at anytime in the creation of the dashboard going forward, it is used in the [Microsoft Defender for Endpoint Dashboard](https://github.com/mattnovitsch/M365/wiki/Microsoft-Defender-for-Endpoint-Dashboard). 
+8. The PowerBIQuery.txt files can be used at anytime in the creation of the dashboard going forward, it is used in the [Microsoft Defender Dashboard](https://github.com/mattnovitsch/M365/wiki/Microsoft-Defender-Dashboard). 
