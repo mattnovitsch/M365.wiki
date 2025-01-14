@@ -1,6 +1,6 @@
 Migrating from Microsoft Defender for endpoint client from Commercial to GCC tenant. This is assuming you have already worked with your CSAM and the Microsoft Transition team and have already onboarded one device to the new GCC tenant first. This is required as backend tenant information needs to be configured. Quick link to this page: [https://aka.ms/DefenderCommercialtoGCCDoc](https://aka.ms/DefenderCommercialtoGCCDoc)
 
-1. Open a support case, support case needs to be create an IcM. 
+1. Open a support case, support case engineer needs to create an IcM. 
 2. Once the Defender GCC instance is up, we can migrate using Intune/ConfigManager/GPO:
 
 * GPO/ConfigManager
