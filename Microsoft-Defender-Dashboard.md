@@ -24,8 +24,7 @@ This dashboard will provide you with your endpoint health status in the security
 ## Prerequisites
 * PowerBI Desktop x64 or Power BI Report Server
 * Power BI Pro License (if you want to publish for others in your organization to see)
-* [Defender Dashboard](https://github.com/mattnovitsch/M365/blob/main/MDE/DefenderDashboard.pbit)
-* [Turn on Diagnostic Settings(optional)](https://github.com/mattnovitsch/M365/wiki/Turn-on-Azure-AD-logs) 
+* [Defender Dashboard](https://github.com/mattnovitsch/M365/blob/main/MDE/DefenderDashboard.pbit) 
 
 ## Steps
 1. Open [MDE Dashboard](https://github.com/mattnovitsch/M365/blob/main/MDEDashboard.pbit). <BR>
