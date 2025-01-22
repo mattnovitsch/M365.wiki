@@ -27,9 +27,9 @@ For the most recent commands, please view them [here.](https://learn.microsoft.c
 
 ## Situations
 ### Need to kick off an antivirus scan
-The script for this is pretty easy:
-`cd 'C:\Program Files\Windows Defender\'
-.\MpCmdRun.exe -scan -scantype 1` <BR>
+The script for this is pretty easy: <BR>
+`cd 'C:\Program Files\Windows Defender\'`  <BR>
+`.\MpCmdRun.exe -scan -scantype 1` <BR>
 ![image](https://github.com/user-attachments/assets/94a36389-6a62-48cf-a898-5ab27f62c4ad)
 
 
@@ -52,6 +52,23 @@ You should get this once its done.
 ### Need to make a configuration change on the endpoint
 
 ### Need to remotely wipe the machine
+Let's say you are not using Intune or something came up where you need to wipe a device immediately. Well we need to script that out, I found the one Microsoft had posted here: [MDM_RemoteWipe class](https://learn.microsoft.com/en-us/windows/win32/dmwmibridgeprov/mdm-remotewipe) <BR>
+`$namespaceName = "root\cimv2\mdm\dmmap"` <BR>
+`$className = "MDM_RemoteWipe"` <BR>
+`$methodName = "doWipeMethod"` <BR>
+`$session = New-CimSession` <BR>
+`$params = New-Object Microsoft.Management.Infrastructure.CimMethodParametersCollection` <BR>
+`$param = [Microsoft.Management.Infrastructure.CimMethodParameter]::Create("param", "", "String", "In")` <BR>
+`$params.Add($param)` <BR>
+`try` <BR>
+`{` <BR>
+`    $instance = Get-CimInstance -Namespace $namespaceName -ClassName $className -Filter "ParentID='./Vendor/MSFT' and InstanceID='RemoteWipe'"` <BR>
+`    $session.InvokeMethod($namespaceName, $instance, $methodName, $params)` <BR>
+`}` <BR>
+`catch [Exception]` <BR>
+`{` <BR>
+`    write-host $_ | out-string` <BR>
+`}` <BR>
 
 ### Remove a device from MDE Management
 
