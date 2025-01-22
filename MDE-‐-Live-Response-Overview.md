@@ -39,6 +39,14 @@ I'm kicking off a quick scan, but you can do whichever you need(documentation be
 Now that we have the script, save it and upload it to your library. <BR>
 ![image](https://github.com/user-attachments/assets/397852a3-f96e-41d5-b966-efe45a0a4ca3)
 
+Validate the script was uploaded using the `library` command to list all your files.
+![image](https://github.com/user-attachments/assets/2ac630df-17dd-4c6b-95da-5d0d77474415)
+
+Upload the file to the endpoint: `putfile RunQuickScan.ps1` <BR>
+![image](https://github.com/user-attachments/assets/d07238de-cde9-4f7b-9347-b15f0da285fd)
+
+You should get this once its done.
+![image](https://github.com/user-attachments/assets/fb8017f2-c1f6-4653-bacd-4ecc3acb2a21)
 
 
 ### Need to make a configuration change on the endpoint
