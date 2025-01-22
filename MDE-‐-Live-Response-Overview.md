@@ -1,0 +1,56 @@
+# Summary
+I have been asked a couple of times now about how to use live response and the benefit of it. In my opinion, live response is great for getting on an endpoint collecting data or correcting situations. 
+
+Top customer situations:
+1. Need to kick off an antivirus scan(you could use the console also)
+2. Need to make a configuration change on the endpoint
+3. Need to remotely wipe the machine(this is assuming you don't want or don't have Intune)
+4. Remove a device from MDE Management
+5. Download a file from an endpoint
+
+## Perquisites
+* Live Reponse Configured
+* PowerShell Scripts or knowledge to create them
+
+## Basic settings
+To access Live Response, you will need to navigate to the device, Device Inventory is a one of the locations. Click on the ellipses and click on Initiate Live Response.  
+![image](https://github.com/user-attachments/assets/c1c7a6cf-a4a3-4be0-b405-c6b34fefd5a1)
+
+
+You can upload PowerShell scripts to your tenant library in the top right corner.
+![image](https://github.com/user-attachments/assets/7bb14921-2631-4526-bd53-31f8e81b4f2a)
+
+For the most recent commands, please view them [here.](https://learn.microsoft.com/en-us/defender-endpoint/live-response#basic-commands)
+
+
+
+
+## Situations
+### Need to kick off an antivirus scan
+The script for this is pretty easy:
+`cd 'C:\Program Files\Windows Defender\'
+.\MpCmdRun.exe -scan -scantype 1` <BR>
+![image](https://github.com/user-attachments/assets/94a36389-6a62-48cf-a898-5ab27f62c4ad)
+
+
+I'm kicking off a quick scan, but you can do whichever you need(documentation below).
+* [Configure and manage Microsoft Defender Antivirus with the mpcmdrun.exe command-line tool](https://learn.microsoft.com/en-us/defender-endpoint/command-line-arguments-microsoft-defender-antivirus)
+
+Now that we have the script, save it and upload it to your library. <BR>
+![image](https://github.com/user-attachments/assets/397852a3-f96e-41d5-b966-efe45a0a4ca3)
+
+
+
+### Need to make a configuration change on the endpoint
+
+### Need to remotely wipe the machine
+
+### Remove a device from MDE Management
+
+### Download a file from an endpoint
+
+## References
+* [Live Response - Basic commands](https://learn.microsoft.com/en-us/defender-endpoint/live-response#live-response-commands)
+* [Live response command examples](https://learn.microsoft.com/en-us/defender-endpoint/live-response-command-examples)
+* [Configure and manage Microsoft Defender Antivirus with the mpcmdrun.exe command-line tool](https://learn.microsoft.com/en-us/defender-endpoint/command-line-arguments-microsoft-defender-antivirus)
+* [MDM_RemoteWipe class](https://learn.microsoft.com/en-us/windows/win32/dmwmibridgeprov/mdm-remotewipe)
