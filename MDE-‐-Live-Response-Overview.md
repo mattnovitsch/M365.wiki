@@ -2,11 +2,11 @@
 I have been asked a couple of times now about how to use live response and the benefit of it. In my opinion, live response is great for getting on an endpoint collecting data or correcting situations. 
 
 Top customer situations:
-1. Need to kick off an antivirus scan(you could use the console also)
-2. Need to make a configuration change on the endpoint
-3. Need to remotely wipe the machine(this is assuming you don't want or don't have Intune)
-4. Remove a device from MDE Management
-5. Get a file from an endpoint
+1. [Need to kick off an antivirus scan(you could use the console also)](https://github.com/mattnovitsch/M365/wiki/MDE-%E2%80%90-Live-Response-Overview#need-to-kick-off-an-antivirus-scan)
+2. [Need to make a configuration change on the endpoint](https://github.com/mattnovitsch/M365/wiki/MDE-%E2%80%90-Live-Response-Overview#need-to-make-a-configuration-change-on-the-endpoint)
+3. [ Need to remotely wipe the machine(this is assuming you don't want or don't have Intune)](https://github.com/mattnovitsch/M365/wiki/MDE-%E2%80%90-Live-Response-Overview#need-to-remotely-wipe-the-machine)
+4. [Remove a device from MDE Management](https://github.com/mattnovitsch/M365/wiki/MDE-%E2%80%90-Live-Response-Overview#need-to-remotely-wipe-the-machine)
+5. [Get a file from an endpoint](https://github.com/mattnovitsch/M365/wiki/MDE-%E2%80%90-Live-Response-Overview#get-a-file-from-an-endpoint)
 
 ## Perquisites
 * Live Reponse Configured
