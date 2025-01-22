@@ -30,30 +30,5 @@ This dashboard will provide you with your endpoint health status in the security
 ## Steps
 1. Open [MDE Dashboard](https://github.com/mattnovitsch/M365/blob/main/MDEDashboard.pbit). <BR>
 **Note: This will take a few minutes as its building the local database to generate the dashboards.**
-2. Select any data set from the Fields column on the right and select Edit Query. <BR>
-![](https://github.com/mattnovitsch/M365/blob/main/MDE/MDE1.jpg) 
-3. Click AADSignons on the left hand side where it says Queries then select Advance Editor at the top. 
-![](https://github.com/mattnovitsch/M365/blob/main/MDE/MDE2.jpg) 
-4. Open the first PowerBIQuery.txt file you saved from the [Azure AD Signon Logs.](https://github.com/mattnovitsch/M365/wiki/Turn-on-Azure-AD-logs). 
-5. Copy all the content and paste it in the Advance Editor then click done.
-* Note:  there is a GUID that changes per workspace in here.
-![](https://github.com/mattnovitsch/M365/blob/main/MDE/MDE3.jpg) 
-6. Click AADSignon-Noninteractive on the left hand side where it says Queries then select Advance Editor at the top. 
-7. Open the second PowerBIQuery.txt file you saved from the [Azure AD Signon Logs.](https://github.com/mattnovitsch/M365/wiki/Turn-on-Azure-AD-logs). 
-8. Copy all the content and paste it in the Advance Editor then click done.
-* Note:  there is a GUID that changes per workspace in here.
-![](https://github.com/mattnovitsch/M365/blob/main/MDE/MDE4.jpg) 
-9. Click Close & Apply when finished. <BR>
-![](https://github.com/mattnovitsch/M365/blob/main/MDE/MDE5.jpg) 
-
-Once the data has been refreshed you should see something like these. <BR> 
-* Note: There is a unhealthy Endpoint page that I was not able to populate due to the fact that it requires loading viruses and malware on the system and I'm sure Microsoft Security wouldn't like that much.
-
-![](https://github.com/mattnovitsch/M365/blob/main/MDE/MDED1.jpg)<br>
-![](https://github.com/mattnovitsch/M365/blob/main/MDE/MDED2.jpg)<br>
-![](https://github.com/mattnovitsch/M365/blob/main/MDE/MDED3.jpg)<br>
-![](https://github.com/mattnovitsch/M365/blob/main/MDE/MDED4.jpg)<br>
-![](https://github.com/mattnovitsch/M365/blob/main/MDE/MDED5.jpg)<br>
-![](https://github.com/mattnovitsch/M365/blob/main/MDE/MDED6.jpg)<br>
-![](https://github.com/mattnovitsch/M365/blob/main/MDE/MDED7.jpg)<br>
- 
+2. During the first time logging in, the system will ask you about your credentials for the API calls. You will need to login with Entra account under Organizational Account. It should ask you twice for this report.
+![image](https://github.com/user-attachments/assets/5201a7ab-c634-4c87-b50d-ecab342e40c7)
