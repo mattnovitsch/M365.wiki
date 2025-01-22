@@ -58,7 +58,26 @@ You should get this once its done.
 ![image](https://github.com/user-attachments/assets/fb8017f2-c1f6-4653-bacd-4ecc3acb2a21)
 
 
+***
+
 ### Need to make a configuration change on the endpoint
+As there can be a lot of different changes we can make to the endpoint with either PowerShell or with the commands available. We are going to stop a process, I opened Notepad as an example.
+![image](https://github.com/user-attachments/assets/93ac3980-ef89-465b-88b1-2b8afabd2955)
+
+Now lets find the process with. <BR>
+`processes -name notepad.exe` <BR>
+Keep track of the pid. <BR>
+![image](https://github.com/user-attachments/assets/428917e7-44c0-4200-ae78-b1f2943f7f18)
+
+Let's pretend it was something we wanted to quarantine.
+`remediate process 11096`
+![image](https://github.com/user-attachments/assets/7553f064-069e-497b-acee-ce472e473c2e)
+
+Since the file is quarantined and no longer a threat I can disconnect or document anything else that I might need to do.
+
+
+***
+
 
 ### Need to remotely wipe the machine
 Let's say you are not using Intune or something came up where you need to wipe a device immediately. Well we need to script that out, I found the one Microsoft had posted here: [MDM_RemoteWipe class](https://learn.microsoft.com/en-us/windows/win32/dmwmibridgeprov/mdm-remotewipe) <BR>
@@ -96,6 +115,8 @@ Run the script. <BR>
 Once the script runs, the system will restart right away. Your Live Response will disconnect or error out shortly after.
 
 
+***
+
 ### Remove a device from MDE Management
 A good example for this one is that a device was onboarded to your tenant but it was a personal device. Since its a person device you don't want to push any configurations to it so we can offboard it from Live Response (you can do it from API as well).
  
@@ -105,7 +126,7 @@ We need to download the offboarding script for Defender for Endpoints (it has a 
 Open the zip file and extract the CMD file somewhere. I'm extracting it to c:\Tools\.
 ![image](https://github.com/user-attachments/assets/7064474c-82d9-499d-aaec-3a10e9f44378)
 
-Creating the PowerShell is just calling the cmd file we extracted.
+Creating the PowerShell is just calling the cmd file we extracted. <BR>
 ![image](https://github.com/user-attachments/assets/7aede2ec-bfb8-433f-aa19-0cab902338ec)
 
 Now you have to upload both files to the Library. <BR>
@@ -128,6 +149,8 @@ Validate offboarding was successful.
 ![image](https://github.com/user-attachments/assets/35df166e-b313-495c-812a-c1194669d0f9)
 
 
+***
+
 ### Get a file from an endpoint
 Connect to the endpoint you need to grab a file from.
 Then lets find the file: <BR>
@@ -139,6 +162,8 @@ Now that we have the path lets download it.
 I added some data to the file and tried again. You can see the file is available in my browser download from there.
 ![image](https://github.com/user-attachments/assets/d03f066d-2e2d-4294-8902-3ad59bca1ade)
 
+
+***
 
 ## References
 * [Live Response - Basic commands](https://learn.microsoft.com/en-us/defender-endpoint/live-response#live-response-commands)
