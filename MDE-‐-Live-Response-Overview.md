@@ -123,7 +123,9 @@ Upload the files to the endpoint.
 Run the PowerShell Script.
 ![image](https://github.com/user-attachments/assets/183bdf42-55d1-4a52-8f55-3f0d39a33aa8)
 
-Validate offboarding was successful
+Validate offboarding was successful.
+`registry 'HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows Advanced Threat Protection\Status\\OnboardingState'`
+![image](https://github.com/user-attachments/assets/35df166e-b313-495c-812a-c1194669d0f9)
 
 
 ### Get a file from an endpoint
