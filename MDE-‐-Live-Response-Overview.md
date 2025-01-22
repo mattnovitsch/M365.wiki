@@ -6,7 +6,7 @@ Top customer situations:
 2. Need to make a configuration change on the endpoint
 3. Need to remotely wipe the machine(this is assuming you don't want or don't have Intune)
 4. Remove a device from MDE Management
-5. Download a file from an endpoint
+5. Get a file from an endpoint
 
 ## Perquisites
 * Live Reponse Configured
@@ -30,7 +30,16 @@ For the most recent commands, please view them [here.](https://learn.microsoft.c
 The script for this is pretty easy: <BR>
 `cd 'C:\Program Files\Windows Defender\'`  <BR>
 `.\MpCmdRun.exe -scan -scantype 1` <BR>
+
 ![image](https://github.com/user-attachments/assets/94a36389-6a62-48cf-a898-5ab27f62c4ad)
+
+If you wanted to scan a USB drive, you can do this: <BR>
+`$USBDriveLetter = Get-WmiObject Win32_Volume -Filter "DriveType='2'"` <BR>
+`cd "C:\Program Files\Windows Defender"` <BR>
+`.\MpCmdRun.exe -Scan -ScanType 2 -file $USBDriveLetter.DriveLetter` <BR>
+`$USBDriveLetter.DriveLetter` <BR>
+
+![image](https://github.com/user-attachments/assets/e5d4ca62-2c1b-4425-8c07-6ea8039d22c8)
 
 
 I'm kicking off a quick scan, but you can do whichever you need(documentation below).
@@ -88,8 +97,36 @@ Once the script runs, the system will restart right away. Your Live Response wil
 
 
 ### Remove a device from MDE Management
+A good example for this one is that a device was onboarded to your tenant but it was a personal device. Since its a person device you don't want to push any configurations to it so we can offboard it from Live Response (you can do it from API as well).
+ 
+We need to download the offboarding script for Defender for Endpoints (it has a small time to live so we have to get it one every 7 days). Make sure you use the Group Policy method so it doesn't require interaction.
+![image](https://github.com/user-attachments/assets/43613d82-049d-45dd-b3a6-bf86f9852e93)
 
-### Download a file from an endpoint
+Open the zip file and extract the CMD file somewhere. I'm extracting it to c:\Tools\.
+![image](https://github.com/user-attachments/assets/7064474c-82d9-499d-aaec-3a10e9f44378)
+
+Creating the PowerShell is just calling the cmd file we extracted.
+![image](https://github.com/user-attachments/assets/7aede2ec-bfb8-433f-aa19-0cab902338ec)
+
+Now you have to upload both files to the Library. <BR>
+![image](https://github.com/user-attachments/assets/69bb57f3-a82b-42ca-9c3d-ea6745963d8c)
+
+![image](https://github.com/user-attachments/assets/966fa808-54c1-46cc-b4b0-6d50f5d2f0bd)
+
+Validate the files made it.
+![image](https://github.com/user-attachments/assets/8d192850-92ce-440a-87bf-3ab662ecf288)
+
+Upload the files to the endpoint.
+![image](https://github.com/user-attachments/assets/35fd7ed0-eae6-4060-acbd-e43ecccd2bb0)
+
+
+Run the PowerShell Script.
+![image](https://github.com/user-attachments/assets/183bdf42-55d1-4a52-8f55-3f0d39a33aa8)
+
+Validate offboarding was successful
+
+
+### Get a file from an endpoint
 
 ## References
 * [Live Response - Basic commands](https://learn.microsoft.com/en-us/defender-endpoint/live-response#live-response-commands)
