@@ -129,6 +129,16 @@ Validate offboarding was successful.
 
 
 ### Get a file from an endpoint
+Connect to the endpoint you need to grab a file from.
+Then lets find the file: <BR>
+`findfile test.txt`
+![image](https://github.com/user-attachments/assets/cb7b184b-2e79-4530-9613-9e14bf8caba5)
+
+Now that we have the path lets download it.
+* File can't be empty as you can see from the error message.
+I added some data to the file and tried again. You can see the file is available in my browser download from there.
+![image](https://github.com/user-attachments/assets/d03f066d-2e2d-4294-8902-3ad59bca1ade)
+
 
 ## References
 * [Live Response - Basic commands](https://learn.microsoft.com/en-us/defender-endpoint/live-response#live-response-commands)
