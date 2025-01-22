@@ -70,6 +70,23 @@ Let's say you are not using Intune or something came up where you need to wipe a
 `    write-host $_ | out-string` <BR>
 `}` <BR>
 
+![image](https://github.com/user-attachments/assets/748dbb1d-d738-4b7b-8775-438323b0b5df)
+
+Upload the script to the Library. <BR>
+![image](https://github.com/user-attachments/assets/176957e2-8538-4204-8cfb-ecc5aef41a91)
+
+Validate the script uploaded. <BR>
+![image](https://github.com/user-attachments/assets/679500bb-6786-4371-98ab-12420583c2ad)
+
+Upload the file to the endpoint. <BR>
+![image](https://github.com/user-attachments/assets/cb064454-2061-43ba-88f8-1bbc33182156)
+
+Run the script. <BR>
+![image](https://github.com/user-attachments/assets/e5eee797-c46b-4fc7-af7b-3ec7281d8854)
+
+Once the script runs, the system will restart right away. Your Live Response will disconnect or error out shortly after.
+
+
 ### Remove a device from MDE Management
 
 ### Download a file from an endpoint
