@@ -2,6 +2,40 @@
 Looking to deploy Windows LAPS for your workstations and servers? We can handle that in two different ways. First, deploying with Intune this allows you to configure it via Intune Account Protection Policy. The second option is pushing a Group Policy Object(GPO), that has this but would need to update the Schema and setting permissions accordingly.
 
 ## Intune Deployment
+Steps:
+
+1. Open [Entra](https://Entra.microsoft.com)
+2. Navigate to Devices > All Devices > Device Settings.
+3. Scroll down and make sure Enable Microsoft Entra Local Administrator Password Solution(LAPS) is set to Yes and click Save.
+
+![image](https://github.com/user-attachments/assets/5efbbfb0-6f49-4286-b841-dd2672581334)
+
+4. Navigate to [Intune](https://intune.microsoft.com)
+5. Navigate to Endpoint Security > Account Protection > Create Policy. Select Windows as the Platform and Local admin password solution(Windows LAPS) as the profile.
+
+![image](https://github.com/user-attachments/assets/1bfbeac9-8d5f-4c39-a956-573bb5df4097)
+
+6. Give the policy a name, I'm going with the very original name of "Windows LAPS" 
+
+![image](https://github.com/user-attachments/assets/890e8de0-737a-424d-aa0e-8288001c2b1b)
+
+7. Settings:
+
+&emsp; a. Backup Directory: Backup the password to Azure AD Only
+&emsp; b. Password Age Days: 30
+&emsp; c. Password Complexity: Large letters + small letters + numbers + special characters (improved readability)
+&emsp; d. Password Length: 64
+&emsp; e. Post Authentication Actions: Reset the password and reboot; upon expiry of the grace period, the managed account password will reset and the managed device will be immediately rebooted.
+&emsp; f. Post Authentication Reset Delay: 24
+
+![image](https://github.com/user-attachments/assets/60c9103f-b980-4b92-a781-a34383411f6f)
+
+8. Assign group of devices/users you want to apply this too. I'm being a lazy admin in my lab and clicking All Devices. I would highly recommend doing a small test group of machines first. Save it and your are done.
+
+![image](https://github.com/user-attachments/assets/db625bd5-6943-48ae-a3b3-eefbe05e50f3)
+
+9. Update the policy on your targeted device.
+10. Navigate to 
 
 ## Group Policy Object Deployment
 Steps:
