@@ -35,7 +35,10 @@ Steps:
 ![image](https://github.com/user-attachments/assets/db625bd5-6943-48ae-a3b3-eefbe05e50f3)
 
 9. Update the policy on your targeted device.
-10. Navigate to 
+10. Navigate to Device > Windows > Select the device you pushed the policy too > Local admin password. 
+
+![image](https://github.com/user-attachments/assets/e93bda30-2625-4b9c-b395-08245fb80355)
+
 
 ## Group Policy Object Deployment
 Steps:
@@ -103,3 +106,4 @@ The errors in there were very helpful for identifying the issue.
 * https://learn.microsoft.com/en-us/powershell/module/laps/update-lapsadschema?view=windowsserver2025-ps
 * https://learn.microsoft.com/en-us/powershell/module/laps/set-lapsadcomputerselfpermission?view=windowsserver2025-ps
 * https://learn.microsoft.com/en-us/troubleshoot/windows-server/windows-security/windows-laps-troubleshooting-guidance
+* https://learn.microsoft.com/en-us/windows-server/identity/laps/laps-overview
