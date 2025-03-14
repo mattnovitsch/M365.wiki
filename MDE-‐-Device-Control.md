@@ -181,7 +181,14 @@ Printing is handled a bit differently than I was expecting, my expectation was t
 
 ![image](https://github.com/user-attachments/assets/66de3ab2-9545-4a1a-a15b-c2e587f934aa)
 
-For printing to a physical printer, it will sent the print job to the print spooler but then block it from going to the printer itself. I was testing with no paper in my printer so I wouldn't waste paper but that broke the process. Once I tried using the printer like normal the control did what it was supposed to do. 
+For printing to a physical printer, it will sent the print job to the print spooler but then block it from going to the printer itself. I was testing with no paper in my printer so I wouldn't waste paper but that broke the process. Once I tried using the printer like normal the control did what it was supposed to do.
+
+## Validation
+To validate the settings are applying to the machine, you can download [MDE Analyzer](https://learn.microsoft.com/en-us/defender-endpoint/run-analyzer-windows). Run it then extract the DeviceControlInfo.txt from the MpSupportFiles.cab.
+
+![image](https://github.com/user-attachments/assets/c3ecbcb4-ec0c-4fdf-95f5-c266a13ce13a)
+
+
 
 ## Reference
 * [ Configuration/DefaultEnforcement](https://learn.microsoft.com/en-us/windows/client-management/mdm/defender-csp?WT.mc_id=Portal-fx#configurationdefaultenforcement)
