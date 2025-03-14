@@ -188,6 +188,17 @@ To validate the settings are applying to the machine, you can download [MDE Anal
 
 ![image](https://github.com/user-attachments/assets/c3ecbcb4-ec0c-4fdf-95f5-c266a13ce13a)
 
+You can also pull it from the registry or PowerShell
+
+Registry: HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows Defender\Policy Manager
+Key: PolicyName
+Registry: HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows Defender\Policy Manager
+Key: PolicyGroups
+
+PowerShell: 
+Rules: (Get-ItemProperty -Path "HKLM:\\SOFTWARE\Policies\Microsoft\Windows Defender\Policy Manager" -Name "PolicyRules") | Out-String | Set-Content .\DeviceControlRulesResults.txt
+Groups: (Get-ItemProperty -Path "HKLM:\\SOFTWARE\Policies\Microsoft\Windows Defender\Policy Manager" -Name "PolicyGroups") | Out-String | Set-Content .\DeviceControlGroupsResults.txt 
+
 
 
 ## Reference
