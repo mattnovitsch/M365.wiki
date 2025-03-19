@@ -206,3 +206,4 @@ Groups: (Get-ItemProperty -Path "HKLM:\\SOFTWARE\Policies\Microsoft\Windows Defe
 * [WPD Devices](https://learn.microsoft.com/en-us/windows/win32/windows-portable-devices)
 * [Deploy and manage device control in Microsoft Defender for Endpoint with Microsoft Intune](https://learn.microsoft.com/en-us/defender-endpoint/device-control-deploy-manage-intune#defining-settings-with-oma-uri)
 * [Device control policy sample: Deny access to all non-approved devices](https://github.com/microsoft/mdatp-devicecontrol/blob/main/deployable%20examples/removable_media_v2/windows/devicecontrol/Deny%20access%20to%20all%20non-approved%20devices.md#intune-ux)
+* [Device control policies in Microsoft Defender for Endpoint-Point Matrix](https://learn.microsoft.com/en-us/defender-endpoint/device-control-policies?tabs=Removable#entries)
