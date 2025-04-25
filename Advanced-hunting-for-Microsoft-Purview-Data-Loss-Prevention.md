@@ -24,6 +24,9 @@ AppEvents <BR>
 | extend Application = tostring(RawEventData.Application) <BR>
 | summarize count = count() by document,Application,SensitiveInfoTypeName,ActionType,DeviceName <BR>
 
+![image](https://github.com/user-attachments/assets/6285341d-d8d4-443a-9310-0256c1de993b)
+
+
 ***
 
 2. This query will list all the files that were copied to removable media.
@@ -60,6 +63,8 @@ CloudAppEvents <BR>
     | project Timestamp, SourceFileName, SensitiveInfoTypeName <BR>
 ) on Timestamp, SourceFileName <BR>
 | project Timestamp, ActionType,SourceFileName,DestinationFilePath,SensitiveInfoTypeName, MediaManufacturer, MediaModel, MediaSerialNumber,UserName, City, CountryCode, IPAddress  <BR>
+![image](https://github.com/user-attachments/assets/78df61e5-f711-459f-8821-9fef178df08a)
+
 
 ***
 3. This query will let you know what files have been printed.
@@ -93,6 +98,7 @@ CloudAppEvents  <BR>
     | project Timestamp, SourceFileName, SensitiveInfoTypeName  <BR>
 ) on Timestamp, SourceFileName  <BR>
 | project Timestamp, ActionType,SourceFileName,SensitiveInfoTypeName, PolicyName,TargetPrinterName,UserName, City, CountryCode, IPAddress  <BR>
+![image](https://github.com/user-attachments/assets/e218c9d1-8d7f-404a-87f2-be5d73d5e124)
 
 ## References
 * [Investigate data loss prevention alerts with Microsoft Defender XDR](https://learn.microsoft.com/en-us/defender-xdr/dlp-investigate-alerts-defender)
