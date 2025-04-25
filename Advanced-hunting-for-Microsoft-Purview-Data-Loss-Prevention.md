@@ -1,11 +1,11 @@
-#Summary
+# Summary
 If you are looking to query your Purview data using KQL, good news that data is sent using the Cloud App connector. What I will be covering is the reporting of files with Sensitive Information Types(SIT) being access, printed, and copied to removeable media.
 
-##Prerequisites
+## Prerequisites
 * Purview Deployed
 * Microsoft Defender for Cloud Apps Deployed
 
-##Hunting  <BR>
+## Hunting
 1. This query fill identify all files that have a SIT assigned to them.
 
 Query:  <BR>
