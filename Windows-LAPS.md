@@ -56,8 +56,10 @@ Steps:
 5. Now we need to create the Group Policy Object to define our configurations. Open Group Policy Management.
 6. Either create a new policy or add this to your default domain policy. <BR>
 **Note: I would recommend using a separate policy so you can target machines or Organizational Units(OUs)**
-7. Navigate to Computer Configuration > Policies > Administrative Templates > System > LAPS
-**Note: There are several options here and depending on your requirements you may need to add or take away from what I am recommending here**
+7. Navigate to Computer Configuration > Policies > Administrative Templates > System > LAPS <BR>
+**Note: There are several options here and depending on your requirements you may need to add or take away from what I am recommending here** <BR>
+**Also if you are missing this section then you will need to download the ADMX template [here](https://www.microsoft.com/en-us/download/details.aspx?id=104593)** <BR>
+
 8. Settings: <BR>
 &emsp; a. Configure size of encrypted password history. Enable and configure to the number of passwords stored.
 
