@@ -85,6 +85,11 @@ Steps:
 
 ![image](https://github.com/user-attachments/assets/b2949dbb-834d-4ec9-82b3-265f49cdb00b)
 
+&emsp; g. Configure authorized password decryptors. Enabled and set group for access passwords.
+
+![image](https://github.com/user-attachments/assets/e46eea1f-3ddf-46ac-af93-6e2ed81204f2)
+
+
 9. For limiting to a small scope of test machines. Remove Authenticated Users from the Security Filtering and add the group of users/devices you want to test with.
 
 10. Open an administrator command prompt on a workstation/server that you targeted. Run `gpupdate /force` to get the policy.
@@ -102,6 +107,9 @@ You can also check in the event viewer(Applicaitons and Services > Microsoft > W
 ![image](https://github.com/user-attachments/assets/fc130ee2-3ffd-4b85-9206-e7a849967678)
 
 The errors in there were very helpful for identifying the issue.
+
+Validate your users/groups have access with this command:
+`Find-LapsADExtendedRights -Identity 'OUWithComputers'`
 
 ## References
 * https://learn.microsoft.com/en-us/windows-server/identity/laps/laps-technical-reference
