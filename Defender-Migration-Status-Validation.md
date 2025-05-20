@@ -1,4 +1,4 @@
-#Summary
+# Summary
 I've seen a lot of customers think they are migrated and in fact are not. There are 3 workloads that get migrated from Commercial to GCC. The Defender for Endpoint(MDE), Defender for Cloud Apps(MDA), and Defender for Identity(MDI) preferably in this order as going outside this order tends to cause problems because backend processes are not pointing to the correct location.
 
 ## Validate MDE
