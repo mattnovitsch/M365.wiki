@@ -34,6 +34,6 @@ If your data center states GCC than you are good.
 1. Problem: Defender for Cloud still onboards to Commercial Defender Tenant even though there is a Defender GCC Tenant.
 Solution: remove Defender for Cloud Extension and reinstall([Migration Steps](https://aka.ms/DefenderCommercialtoGCCDoc)) if problem persists open support case/IcM.
 
-2. Intune is onboarding to Commercial tenant instead of Defender GCC Tenant
+2. Problem: Intune is onboarding to Commercial tenant instead of Defender GCC Tenant. <BR>
 Solution: Delete old onboarding policy under Endpoint Security > Endpoint detection and response and recreate it. If problem persists, delete it again and use onboard instead of Auto from Connector and manually paste the onboarding script into the field from [Defender XDR](https://security.microsoft.com). <BR>
 ![image](https://github.com/user-attachments/assets/784b0331-e4b8-4094-955a-fab00d79b899)
