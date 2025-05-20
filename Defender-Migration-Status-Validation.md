@@ -28,3 +28,4 @@ If your data center states GCC than you are good.
 1. If you have any workloads that are not migrated, then we need to open a support case and get the case engineer to open an IcM. 
 2. If you need assistance and would like to discuss the path forward, then please feel free to ping me on teams or put in a FastTrack SME request and note in the request that it's a "Commercial to GCC transition" somewhere.
 3. If you are unsure of next steps, please let me know.
+4. [Migration Steps](https://aka.ms/DefenderCommercialtoGCCDoc)
