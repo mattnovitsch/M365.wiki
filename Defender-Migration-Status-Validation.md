@@ -37,3 +37,7 @@ Solution: remove Defender for Cloud Extension and reinstall([Migration Steps](ht
 2. Problem: Intune is onboarding to Commercial tenant instead of Defender GCC Tenant. <BR>
 Solution: Delete old onboarding policy under Endpoint Security > Endpoint detection and response and recreate it. If problem persists, delete it again and use onboard instead of Auto from Connector and manually paste the onboarding script into the field from [Defender XDR](https://security.microsoft.com). <BR>
 ![image](https://github.com/user-attachments/assets/784b0331-e4b8-4094-955a-fab00d79b899)
+
+3. If Defender for Cloud Apps is not working, you can also check your license for the product. If you have confirm you have the licenses then you would need a support case for the PG to investigate.
+![image](https://github.com/user-attachments/assets/ae07513e-dc4f-4bf8-b9ca-fb4532daf727)
+
