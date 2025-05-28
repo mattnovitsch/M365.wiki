@@ -56,7 +56,8 @@ Using Intune to Migrate agents into GCC Tenant.
 * Review the settings then click Save
 ![image](https://github.com/mattnovitsch/M365/assets/61195587/c22a6706-4fc5-487c-b324-d6e0d9604435)
 
-3. If you are using Defender for Cloud and ARC([Migrate to tenant from Public to GCC (Gov) - Overview](https://dev.azure.com/ASIM-Security/Infrastructure%20Solutions/_wiki/wikis/Defender%20for%20Cloud/2518/Migrate-to-tenant-from-Public-to-GCC-(Gov))): 
+3. If you are using Defender for Cloud and ARC([Migrate to tenant from Public to GCC (Gov) - Overview](https://dev.azure.com/ASIM-Security/Infrastructure%20Solutions/_wiki/wikis/Defender%20for%20Cloud/2518/Migrate-to-tenant-from-Public-to-GCC-(Gov))): <BR>
+**NOTE**: This piece is required to point Defender for Cloud to the new GCC Tenant for Defender for endpoint 
 * Turn off the 'Endpoint protection' MDC component:
 * MDC Environment settings
 * Select the subscription
