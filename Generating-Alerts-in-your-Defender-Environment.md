@@ -1,0 +1,33 @@
+# Summary
+I want to start off and say this is test files and queries; however, please use caution when testing your environment. The tasks that are created are meant to be run daily like in a lab environment so alerts can trigger.
+
+This can be used to create samples of activities in your environment great for customer presentations or learning about different attacks that could happen.
+
+**Please note this is NOT meant to be ran in a production environment.**
+
+## Prerequisites
+* [Labs.zip](https://github.com/mattnovitsch/M365/blob/main/labs/Labs.zip)
+* Location: C:\tools\ folder
+
+## Steps
+1. Download [Labs.zip](https://github.com/mattnovitsch/M365/blob/main/labs/Labs.zip)
+2. Extract all items in Tools folder
+![image](https://github.com/user-attachments/assets/3af3e0bb-8d7e-471d-ac64-51c5b4425076)
+
+3. Open Administrator PowerShell and navigate to c:\tools\labs
+![image](https://github.com/user-attachments/assets/e8b7394b-34f0-4372-ba11-32bdb5a1c63c)
+
+4. Run Setup.ps1 <BR>
+![image](https://github.com/user-attachments/assets/c96bd1af-9a70-43bd-8db7-a7d72d00c02c)
+
+5. Validate the tasks are in Task Scheduler. <BR>
+![image](https://github.com/user-attachments/assets/1a59b871-fe73-4901-9801-d9d003732481)
+
+6. You can kick off the jobs manually or let them run on their own. Once they complete though, you should see the following alerts.
+![image](https://github.com/user-attachments/assets/063c202a-b801-477b-a60b-b90c68f6200e)
+
+## References
+* [MDI/MDI_Playbook_Sample.md at main · DanielpFR/MDI](https://github.com/DanielpFR/MDI/blob/main/MDI_Playbook_Sample.md)
+
+## Uninstall
+If you would like to remove them then please download the [Uninstall file](https://github.com/mattnovitsch/M365/blob/main/labs/RemoveTasks.ps1).
