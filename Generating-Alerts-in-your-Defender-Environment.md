@@ -1,7 +1,16 @@
 # Summary
 I want to start off and say this is test files and queries; however, please use caution when testing your environment. The tasks that are created are meant to be run daily like in a lab environment so alerts can trigger.
 
-This can be used to create samples of activities in your environment great for customer presentations or learning about different attacks that could happen.
+This can be used to create samples of activities in your environment great for customer presentations or learning about different attacks that could happen. The following are what will be triggered:
+
+1. Network Protection
+2. Download EICAR File
+3. Download of PUA File
+4. Run ORADAD (Security principal reconnaissance (LDAP))
+5. Reconnaissance
+6. ⁠RemotePowerShell/Latermovement
+7. Removal of Defender(tamper protection)
+8. ⁠SuspiciousPowershell
 
 **Please note this is NOT meant to be ran in a production environment.**
 
