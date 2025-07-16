@@ -11,6 +11,7 @@ This can be used to create samples of activities in your environment great for c
 6. ⁠RemotePowerShell/Latermovement
 7. Removal of Defender(tamper protection)
 8. ⁠SuspiciousPowershell
+9. AMSI Test
 
 **Please note this is NOT meant to be ran in a production environment.**
 
