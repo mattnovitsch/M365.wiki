@@ -13,7 +13,9 @@ This can be used to create samples of activities in your environment great for c
 8. ⁠SuspiciousPowershell
 9. AMSI Test
 
-I added an OnDemandRun.ps1 to the labs.zip that will run all the scripts in a row so you don't have to wait for the scheduled tasks. If you run the OnDemandRun.ps1 file expect Defender to kick off Attack Disruption and disable the account you are using.
+I added an OnDemandRun.ps1 to the labs.zip that will run all the scripts in a row so you don't have to wait for the scheduled tasks. If you run the OnDemandRun.ps1 file expect Defender to kick off Attack Disruption and disable the account you are using. It will also make a nice attack web.
+<img width="1593" height="869" alt="image" src="https://github.com/user-attachments/assets/41f938fa-2885-46a1-ab73-6f02ce1b7762" />
+
 
 **Please note this is NOT meant to be ran in a production environment.**
 
