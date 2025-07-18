@@ -42,6 +42,7 @@ I added an OnDemandRun.ps1 to the labs.zip that will run all the scripts in a ro
 
 ## References
 * [MDI/MDI_Playbook_Sample.md at main · DanielpFR/MDI](https://github.com/DanielpFR/MDI/blob/main/MDI_Playbook_Sample.md)
+* [aka.ms/mdedemos](https://learn.microsoft.com/en-us/defender-endpoint/defender-endpoint-demonstrations)
 
 ## Uninstall
 If you would like to remove them then please download the [Uninstall file](https://github.com/mattnovitsch/M365/blob/main/labs/RemoveTasks.ps1).
