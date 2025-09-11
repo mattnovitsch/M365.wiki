@@ -2,8 +2,8 @@
 This will walk you through the process to create Privileged Identity Management (PIM) groups that can be activated for your Defender XDR Roles.
 
 # Requirements
-Every user who is eligible for membership in or ownership of a PIM for Groups must have a Microsoft Entra ID P2 or Microsoft Entra ID Governance license.
-Defender License
+* Every user who is eligible for membership in or ownership of a PIM for Groups must have a Microsoft Entra ID P2 or Microsoft Entra ID Governance license.
+* Defender License
 
 # Deployment
 ## Setting Up Entra groups
