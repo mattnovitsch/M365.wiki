@@ -16,4 +16,4 @@ I came up with three different queries:
 ![image](https://github.com/user-attachments/assets/ad64dafc-d975-485c-8524-244933220a7b)
 
 ## KQL Download
-KQL can be found [here](https://github.com/mattnovitsch/M365/blob/main/KQL/MDE/MDE-FindAccountsAddedtoGroup).
+KQL can be found [here](https://github.com/mattnovitsch/M365/blob/main/KQL/MDE/MDE-FindAccountsAddedtoGroups).
