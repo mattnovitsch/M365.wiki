@@ -20,10 +20,11 @@ This dashboard will provide you with your endpoint health status in the security
 ![image](https://github.com/user-attachments/assets/9f8c3ac0-9dc1-4668-af8d-30f3f12bfea1)
 
 * Device Configuration
-<img width="1157" height="651" alt="image" src="https://github.com/user-attachments/assets/06931eee-9a3e-4987-9a12-8f9e830ecb6b" />
+<img width="1157" height="651" alt="image" src="https://github.com/user-attachments/assets/b4fe77cf-156e-4288-9c49-38854a7786fe" />
 
 * ASR Rules Deployed
-<img width="1154" height="654" alt="image" src="https://github.com/user-attachments/assets/fc772eb9-2de8-4810-a559-6d93fd5596d8" />
+<img width="1154" height="654" alt="image" src="https://github.com/user-attachments/assets/b2a176de-bc5b-4b29-a073-c1b0e24a5b4e" />
+
 
 
 
