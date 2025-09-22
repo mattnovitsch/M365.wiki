@@ -19,6 +19,13 @@ This dashboard will provide you with your endpoint health status in the security
 * High Risk Endpoints
 ![image](https://github.com/user-attachments/assets/9f8c3ac0-9dc1-4668-af8d-30f3f12bfea1)
 
+* Device Configuration
+<img width="1157" height="651" alt="image" src="https://github.com/user-attachments/assets/06931eee-9a3e-4987-9a12-8f9e830ecb6b" />
+
+* ASR Rules Deployed
+<img width="1154" height="654" alt="image" src="https://github.com/user-attachments/assets/fc772eb9-2de8-4810-a559-6d93fd5596d8" />
+
+
 
 
 ## Prerequisites
@@ -29,5 +36,5 @@ This dashboard will provide you with your endpoint health status in the security
 ## Steps
 1. Open [Defender Dashboard](https://github.com/mattnovitsch/M365/blob/main/MDE/DefenderDashboard.pbit). <BR>
 **Note: This will take a few minutes as its building the local database to generate the dashboards.**
-2. During the first time logging in, the system will ask you about your credentials for the API calls. You will need to login with Entra account under Organizational Account. It should ask you twice for this report.
+2. During the first time logging in, the system will ask you about your credentials for the API calls. You will need to login with Entra account under Organizational Account. It should ask you twice for this report. <BR>
 ![image](https://github.com/user-attachments/assets/5201a7ab-c634-4c87-b50d-ecab342e40c7)
