@@ -2,7 +2,7 @@
 This dashboard will provide you with information on your Defender for Office environment, provides you with details on Malware, Phish, Spam, URL Clicks, Submissions and more. This information is pulled directly from the Microsoft Security API for your tenant.  The pages include(these are examples I could get from my lab so I couldn't get all the tabs filled:
 
 * Overview
-<img width="1428" height="799" alt="image" src="https://github.com/user-attachments/assets/f5483b0b-c6ae-4b83-ae19-a9e1cd58cada" />
+<img width="1428" height="799" alt="image" src="https://github.com/user-attachments/assets/41f1a834-ae26-4091-9da9-7708bfb33258" />
 
 * Phish Detections
 <img width="1429" height="800" alt="image" src="https://github.com/user-attachments/assets/8a945588-bc6c-42cc-8227-84bb323712ef" />
