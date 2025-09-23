@@ -29,3 +29,6 @@ This dashboard will provide you with information on your Defender for Office env
 **Note: This will take a few minutes as its building the local database to generate the dashboards.**
 2. During the first time logging in, the system will ask you about your credentials for the API calls. You will need to login with Entra account under Organizational Account. It should ask you twice for this report. <BR>
 ![image](https://github.com/user-attachments/assets/5201a7ab-c634-4c87-b50d-ecab342e40c7)
+
+## References
+I got this dashboard from here and updated it with somethings I think needed to be changed, like the maps for example: [MDODetectionDetailsv2.3.1(legacy)](https://github.com/Azure/Azure-Sentinel/blob/master/Tools/Microsoft%20Defender%20for%20Office%20365/Microsoft%20Defender%20for%20Office%20365%20Detection%20Details%20Report/MDO%20Detection%20Details%20Report%20v2.3.1(legacy).pbit)
