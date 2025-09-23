@@ -1,0 +1,31 @@
+# Summary
+This dashboard will provide you with information on your Defender for Office environment, provides you with details on Malware, Phish, Spam, URL Clicks, Submissions and more. This information is pulled directly from the Microsoft Security API for your tenant.  The pages include(these are examples I could get from my lab so I couldn't get all the tabs filled:
+
+* Overview
+<img width="1428" height="799" alt="image" src="https://github.com/user-attachments/assets/f5483b0b-c6ae-4b83-ae19-a9e1cd58cada" />
+
+* Phish Detections
+<img width="1429" height="800" alt="image" src="https://github.com/user-attachments/assets/8a945588-bc6c-42cc-8227-84bb323712ef" />
+
+* Spam Detections
+<img width="1428" height="802" alt="image" src="https://github.com/user-attachments/assets/09b0da7a-dbbb-4b7d-8a18-fcc10d38be61" />
+
+* URL Clicks
+<img width="1428" height="801" alt="image" src="https://github.com/user-attachments/assets/773d136d-b8be-4066-8c8c-5047e273daf4" />
+
+* Top Users/Senders
+<img width="1426" height="800" alt="image" src="https://github.com/user-attachments/assets/0d2c098d-5790-4cd5-aa93-837b1567530f" />
+
+* Submissions
+<img width="1431" height="801" alt="image" src="https://github.com/user-attachments/assets/88d4a812-9229-479b-907b-d740ccbd9478" />
+
+## Prerequisites
+* PowerBI Desktop x64 or Power BI Report Server
+* Power BI Pro License (if you want to publish for others in your organization to see)
+* [MDO Dashboard](https://github.com/mattnovitsch/M365/blob/main/MDO/MDO%20Dashboard.pbit) 
+
+## Steps
+1. Open [MDO Dashboard](https://github.com/mattnovitsch/M365/blob/main/MDO/MDO%20Dashboard.pbit). <BR>
+**Note: This will take a few minutes as its building the local database to generate the dashboards.**
+2. During the first time logging in, the system will ask you about your credentials for the API calls. You will need to login with Entra account under Organizational Account. It should ask you twice for this report. <BR>
+![image](https://github.com/user-attachments/assets/5201a7ab-c634-4c87-b50d-ecab342e40c7)
