@@ -29,7 +29,11 @@ This dashboard will provide you with information on your Defender for Office env
 ## Prerequisites
 * PowerBI Desktop x64 or Power BI Report Server
 * Power BI Pro License (if you want to publish for others in your organization to see)
-* [MDO Dashboard](https://github.com/mattnovitsch/M365/blob/main/MDO/MDO%20Dashboard.pbit) 
+* [MDO Dashboard](https://github.com/mattnovitsch/M365/blob/main/MDO/MDO%20Dashboard.pbit)
+
+## Permissions
+* You will need at least Security Reader to view this data.
+* You can also get access via URBAC roles in Defender XDR, please work with your Defender Administrator.
 
 ## Steps
 1. Open [MDO Dashboard](https://github.com/mattnovitsch/M365/blob/main/MDO/MDO%20Dashboard.pbit). <BR>
