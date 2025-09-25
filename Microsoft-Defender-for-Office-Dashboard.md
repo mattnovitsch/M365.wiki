@@ -4,6 +4,13 @@ This dashboard will provide you with information on your Defender for Office env
 * Overview
 <img width="1428" height="799" alt="image" src="https://github.com/user-attachments/assets/41f1a834-ae26-4091-9da9-7708bfb33258" />
 
+* Email Malware Detection
+<img width="1426" height="803" alt="image" src="https://github.com/user-attachments/assets/9577ba41-394d-48dd-a769-4de0f77e3b37" />
+
+* File Malware Detection
+<img width="1426" height="800" alt="image" src="https://github.com/user-attachments/assets/90f28676-3bfa-4b8c-abd5-e13108eebdfe" />
+
+
 * Phish Detections
 <img width="1429" height="800" alt="image" src="https://github.com/user-attachments/assets/8a945588-bc6c-42cc-8227-84bb323712ef" />
 
