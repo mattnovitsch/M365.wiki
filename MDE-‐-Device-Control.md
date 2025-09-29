@@ -199,7 +199,18 @@ PowerShell:
 Rules: (Get-ItemProperty -Path "HKLM:\\SOFTWARE\Policies\Microsoft\Windows Defender\Policy Manager" -Name "PolicyRules") | Out-String | Set-Content .\DeviceControlRulesResults.txt
 Groups: (Get-ItemProperty -Path "HKLM:\\SOFTWARE\Policies\Microsoft\Windows Defender\Policy Manager" -Name "PolicyGroups") | Out-String | Set-Content .\DeviceControlGroupsResults.txt 
 
+## MDE P1 Customer Reporting options
+For P1 customers that do not have Advanced hunting, you can get the details of what devices are plugged in via Event Viewer
 
+I found two event ids under the security log that will track devices plugged in and when policy triggers.
+
+To get 4663, you need to enable it via policy or GPO.
+<img width="1562" height="1008" alt="image" src="https://github.com/user-attachments/assets/79c88dbe-59aa-4b6e-ae7e-eba6c0733017" />
+
+Event 6416: this one gives you additional details on the usb devices plugged in. <BR>
+<img width="564" height="636" alt="image" src="https://github.com/user-attachments/assets/62e85fee-7664-4bdc-9cca-203f663df546" />
+
+Additional to Event IDs, you can look at the Device Timeline on the endpoint itself but you have to be looking at a single device at a time.
 
 ## Reference
 * [ Configuration/DefaultEnforcement](https://learn.microsoft.com/en-us/windows/client-management/mdm/defender-csp?WT.mc_id=Portal-fx#configurationdefaultenforcement)
