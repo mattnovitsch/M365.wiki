@@ -104,4 +104,4 @@ CloudAppEvents  <BR>
 * [Investigate data loss prevention alerts with Microsoft Defender XDR](https://learn.microsoft.com/en-us/defender-xdr/dlp-investigate-alerts-defender)
 * [Investigate insider risk threats in the Microsoft Defender portal](https://learn.microsoft.com/en-us/defender-xdr/dlp-investigate-alerts-defender)
 * [Advanced hunting for Microsoft Purview Data Loss Prevention (DLP) incidents](https://techcommunity.microsoft.com/blog/microsoft-security-blog/advanced-hunting-for-microsoft-purview-data-loss-prevention-dlp-incidents/3821330)
-* [KQL SITReporting file](https://github.com/mattnovitsch/M365/blob/main/KQL/Purview/SITReporting)
+* [KQL SITReporting file](https://github.com/mattnovitsch/M365/blob/main/KQL/MDA/PurviewSITReporting.txt)
