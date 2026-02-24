@@ -1,7 +1,7 @@
 # Summary
 I've seen a lot of customers think they are migrated and in fact are not. There are 3 workloads that get migrated from Commercial to GCC. The Defender for Endpoint(MDE), Defender for Cloud Apps(MDA), and Defender for Identity(MDI) preferably in this order as going outside this order tends to cause problems because backend processes are not pointing to the correct location.
 
-Points of confusion, there is no Entra GCC or Azure services they all live in Commercial. Intune calls under Commercial also. Here is a chart to help with that confusion:
+Points of confusion, there is no Entra GCC or Azure services they all live in Commercial. Intune calls under Commercial also. Here is a chart to help with that confusion:<BR>
 <img width="415" height="128" alt="image" src="https://github.com/user-attachments/assets/20613b05-3ed1-4166-8790-ced00b18a66c" />
 
 
