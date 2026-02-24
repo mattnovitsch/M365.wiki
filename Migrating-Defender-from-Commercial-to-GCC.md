@@ -1,5 +1,9 @@
 Migrating from Microsoft Defender for endpoint client from Commercial to GCC tenant. This will walk you through migrating Defender for Endpoint from Commercial to GCC instance. Quick link to this page: [https://aka.ms/DefenderCommercialtoGCCDoc](https://aka.ms/DefenderCommercialtoGCCDoc)
 
+Points of confusion, there is no Entra GCC or Azure services they all live in Commercial. Intune calls under Commercial also. Here is a chart to help with that confusion:
+<img width="415" height="128" alt="image" src="https://github.com/user-attachments/assets/20613b05-3ed1-4166-8790-ced00b18a66c" />
+
+
 1. Open a support case, support case engineer needs to create an IcM. 
 2. Once the Defender GCC instance is up, we can migrate using Intune/ConfigManager/GPO:
 
