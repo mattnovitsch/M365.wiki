@@ -155,6 +155,24 @@ They should look like this when done: <BR>
 Please work within your organization to determine which applications you want to block.
 > Note: Once the policy is created/updated, there is a delay when this will take effect. General rule of thumb is 15 minutes to an hour. 
 
+FAQ: 
+1) Q: If someone turns off (doesn't initiate GSA), can they access the apps (I would think so). 
+A: We can set policies in Intune or using applications like AppLocker to prevent users from turn it off. Additional you can set an CA policy that would require it on for connecting to company resources.
+
+2) Q: What is the potential load to process the script?  
+A: Initial load was a little long (600domains on mine took about 30 minutes to upload) but didn't slow my client down. I also created the script to support in Azure Runbooks or any other scripting platform you use.
+
+3) Q: How often does it refresh its list client-side?
+A: 15 minutes to 2 hours seems to be what I have seen. 
+
+4) Q: What is the message to the client and is it customizable?
+A: Only with HTTPS Traffic
+
+5) Q: Is it browser vendor independent?
+A: I've tested GSA in Chrome, Edge, and Firefox
+<img width="1909" height="1034" alt="image" src="https://github.com/user-attachments/assets/19387cef-a36a-4708-bac5-623c5c8ed5a6" />
+
+
 ## References
 * [What is Global Secure Access](https://learn.microsoft.com/en-us/entra/global-secure-access/overview-what-is-global-secure-access)
 * [Global Secure Access client overview](https://learn.microsoft.com/en-us/entra/global-secure-access/concept-clients)
