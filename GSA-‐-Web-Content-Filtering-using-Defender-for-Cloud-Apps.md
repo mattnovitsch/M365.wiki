@@ -18,6 +18,7 @@ Licensing Requirements
 * Microsoft Entra Internet Access (standalone license) <BR>
 OR
 * Microsoft Entra Suite (includes Internet Access)
+* Defender for Cloud Apps (E5/E7,Security add-ons)
 
 Government Clouds:
 <div style='line-height:20px'>
@@ -42,6 +43,13 @@ US Government L5 (GCCH) | Not   supported
 US Government DoD | Not   supported
 China (21Vianet) | Not   supported
 </div>
+
+## Prerequisites
+* Defender for Cloud Apps - Cloud App Catalog - Applications marked as unsanctioned
+
+## Optional Configurations
+* Defender for Endpoint deployed in Active or Passive Mode
+* Defender for Cloud Apps Log Collector deployed
 
 ## Entra Configuration
 ### Creating App Registration
@@ -95,4 +103,5 @@ China (21Vianet) | Not   supported
 ## References
 * [What is Global Secure Access](https://learn.microsoft.com/en-us/entra/global-secure-access/overview-what-is-global-secure-access)
 * [Cloud feature availability for commercial and US Government customers](https://learn.microsoft.com/en-us/azure/security/fundamentals/feature-availability)
-* 
+* [Log process flow: From raw data to risk assessment](https://learn.microsoft.com/en-us/defender-cloud-apps/set-up-cloud-discovery#supported-firewalls-and-proxies)
+* [Configure automatic log upload for continuous reports](https://learn.microsoft.com/en-us/defender-cloud-apps/discovery-docker)
