@@ -155,7 +155,7 @@ They should look like this when done: <BR>
 Please work within your organization to determine which applications you want to block.
 > Note: Once the policy is created/updated, there is a delay when this will take effect. General rule of thumb is 15 minutes to an hour. 
 
-FAQ: 
+### FAQ: 
 1) Q: If someone turns off (doesn't initiate GSA), can they access the apps (I would think so). 
 A: We can set policies in Intune or using applications like AppLocker to prevent users from turn it off. Additional you can set an CA policy that would require it on for connecting to company resources.
 
