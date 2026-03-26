@@ -99,6 +99,25 @@ China (21Vianet) | Not   supported
 * MDCATenant: First part of the API URL from Step 2 of Microsoft Defender for Cloud Apps API Configuration
 * MDCARegion: Second part of the API URL from Step 2 of Microsoft Defender for Cloud Apps API Configuration
 * MDCAToken: Step 5 of Microsoft Defender for Cloud Apps API Configuration
+4. Save and run the script as administrator. You could get an output like this depending on what was configuration in the cloud app catalog.
+<img width="501" height="171" alt="image" src="https://github.com/user-attachments/assets/20ab3a89-d659-43d5-9af6-928bf6c1a61a" />
+
+### Validation/Testing/Troubleshooting
+1. Navigate back to Cloud Apps in [Defender XDR](https://security.microsoft.com/)
+2. Click on Cloud App Catalog on the far left side.
+3. Pick an application you want to block(called unsanctioned in Cloud Apps). For this example I am going to pick on CNN. Click the box next to the application or the box on the top next to App to select all.
+<img width="1569" height="431" alt="image" src="https://github.com/user-attachments/assets/71579ae3-56c4-4f7e-8604-55653ca13552" />
+
+4. Click Tag app then select Tag as Unsanctioned
+<img width="830" height="476" alt="image" src="https://github.com/user-attachments/assets/00273337-0560-4b6e-b2c2-094f2e63c37b" />
+
+They should look like this when done: <BR>
+<img width="887" height="419" alt="image" src="https://github.com/user-attachments/assets/11f41ea6-ae60-4f43-b6a1-4e25a3f23ea5" />
+
+5. Open an administrative PowerShell and run the script. Your output should look like this.
+<img width="956" height="483" alt="image" src="https://github.com/user-attachments/assets/7c12c183-b2e2-4eaa-ad36-7ddd8e613c0a" />
+
+> Note: Even though we only selected 4 applications, there were 14 domains associated with the applications.
 
 ## References
 * [What is Global Secure Access](https://learn.microsoft.com/en-us/entra/global-secure-access/overview-what-is-global-secure-access)
