@@ -63,8 +63,35 @@ China (21Vianet) | Not   supported
 8. Make sure you copy the Value as it is needed for later in this process.
 <img width="1317" height="425" alt="image" src="https://github.com/user-attachments/assets/b8bd8c85-221b-4bad-8294-d268012a3b71" />
 
+9. Click Overview and copy TenantID and ClientID
+<img width="800" height="461" alt="image" src="https://github.com/user-attachments/assets/86446c28-62b4-4854-bb19-8d7b6ae636e6" />
+
+### Microsoft Defender for Cloud Apps API Configuration
+1. Navigate to [Defender XDR](https://security.microsoft.com/cloudapps/settings)
+2. Copy the API URL
+<img width="1398" height="555" alt="image" src="https://github.com/user-attachments/assets/77ad107b-8498-4d4b-a882-5072bbbc1c00" />
+
+3. Navigate to API Tokens in the middle column and then click Add Token
+<img width="1578" height="443" alt="image" src="https://github.com/user-attachments/assets/7a6bbc74-a2a4-40f7-93e1-1737e9aade61" />
+
+4. Provide your token with a meaningful name for your origination(I'm naming mine MDAtoGSAToken for the documentation), then click Generate
+<img width="355" height="825" alt="image" src="https://github.com/user-attachments/assets/a6ee0e90-76d4-4cd3-9b1a-e1cf9a6c248d" />
+
+5. Copy this number also and save it for later.
+<img width="593" height="283" alt="image" src="https://github.com/user-attachments/assets/bb266840-682e-4613-9c97-b6479d5ab8d4" />
+
 ### Script Configuration
-1. 
+1. Download [MDAExport-blockscript-Template.ps1](https://github.com/mattnovitsch/M365/blob/main/MDA/MDAExport-blockscript-Template.ps1)
+2. Edit the script in your favorite editor(I just used notepad)
+3. At the tope of the script you will have your variables that need to enter in. Enter the Following from previous steps:
+* TenantID: Step 9 of Creating App Registration
+* ClientID: Step 9 of Creating App Registration
+* ClientSecret: Step 8 of Creating App Registration
+* PolicyName: Leave Default or change to your Organizational requirements.
+* MDCATenant: First part of the API URL from Step 2 of Microsoft Defender for Cloud Apps API Configuration
+* MDCARegion: Second part of the API URL from Step 2 of Microsoft Defender for Cloud Apps API Configuration
+* MDCAToken: Step 5 of Microsoft Defender for Cloud Apps API Configuration
+
 ## References
 * [What is Global Secure Access](https://learn.microsoft.com/en-us/entra/global-secure-access/overview-what-is-global-secure-access)
 * [Cloud feature availability for commercial and US Government customers](https://learn.microsoft.com/en-us/azure/security/fundamentals/feature-availability)
