@@ -88,7 +88,7 @@ China (21Vianet) | Not   supported
 5. Copy this number also and save it for later.
 <img width="593" height="283" alt="image" src="https://github.com/user-attachments/assets/bb266840-682e-4613-9c97-b6479d5ab8d4" />
 
-### Script Configuration
+### Script Configuration/Execution
 1. Download [MDAExport-blockscript-Template.ps1](https://github.com/mattnovitsch/M365/blob/main/MDA/MDAExport-blockscript-Template.ps1)
 2. Edit the script in your favorite editor(I just used notepad)
 3. At the tope of the script you will have your variables that need to enter in. Enter the Following from previous steps:
@@ -101,6 +101,34 @@ China (21Vianet) | Not   supported
 * MDCAToken: Step 5 of Microsoft Defender for Cloud Apps API Configuration
 4. Save and run the script as administrator. You could get an output like this depending on what was configuration in the cloud app catalog.
 <img width="501" height="171" alt="image" src="https://github.com/user-attachments/assets/20ab3a89-d659-43d5-9af6-928bf6c1a61a" />
+
+### Global Secure Access Configurations
+1. Navigate to [Entra](https://entra.microsoft.com)
+2. Navigate to Global Secure Access > Secure > Web Content Filtering Policies. You should see the policy with the name the script created
+<img width="1344" height="709" alt="image" src="https://github.com/user-attachments/assets/5e124964-4ef2-4146-bb91-1e9459b67ad0" />
+
+3. Navigate to Global Secure Access > Secure > Security Profiles then click Create Profile
+4. Provide the policy with a name that is meaningful to your organization then click next
+<img width="751" height="383" alt="image" src="https://github.com/user-attachments/assets/ab89063a-a318-41f4-b5a8-c8eadd0e7c76" />
+
+5. Click Link a policy and existing web filtering policy
+<img width="573" height="544" alt="image" src="https://github.com/user-attachments/assets/0ed2e05d-3344-4d7a-b0ea-d1507ab882f2" />
+
+6. When you click Policy Name you should see the policy we saw in step 2, click Add to link the policy
+<img width="569" height="287" alt="image" src="https://github.com/user-attachments/assets/1f4ad70f-b178-4ef9-8f08-dfb5198b996b" />
+
+7. Review and create profile.
+8. Navigate to Conditional Access > Policies > New Policy
+<img width="998" height="692" alt="image" src="https://github.com/user-attachments/assets/0bc9b09a-fd35-4324-9d20-adb7463b5406" />
+
+9. Provide the policy with a name, I called mine "GSA"
+10. Define users for this policy(I would highly encourage test users first before deploying it to everyone)
+11. Under Target Resources > All Internet Resources with Global Secure Access
+<img width="611" height="708" alt="image" src="https://github.com/user-attachments/assets/7b3f8a3b-0c9b-4760-aac4-45710e799a1e" />
+
+12. Under Session > Use Global Secure Access Security profile > Select your profile.
+<img width="1601" height="832" alt="image" src="https://github.com/user-attachments/assets/09b6aa0e-61ef-412f-aca4-665f7d4bbadd" />
+
 
 ### Validation/Testing/Troubleshooting
 1. Navigate back to Cloud Apps in [Defender XDR](https://security.microsoft.com/)
