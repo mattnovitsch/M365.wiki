@@ -129,6 +129,11 @@ China (21Vianet) | Not   supported
 12. Under Session > Use Global Secure Access Security profile > Select your profile.
 <img width="1601" height="832" alt="image" src="https://github.com/user-attachments/assets/09b6aa0e-61ef-412f-aca4-665f7d4bbadd" />
 
+### Global Secure Access Client Deployment
+1. Navigate to [Entra](https://entra.microsoft.com)
+2. Navigate to Global Secure Access > Connect > Client Download
+3. Download the client on the machines you are testing on. For testing, I would just manually install it on the first client and then work on a deployment play with Intune, Configuration Manager, or whatever your MDM/Endpoint Management Solution is.
+> Note: Please feel free to use the reference material for client deployment at the bottom of the page.
 
 ### Validation/Testing/Troubleshooting
 1. Navigate back to Cloud Apps in [Defender XDR](https://security.microsoft.com/)
@@ -152,6 +157,7 @@ Please work within your organization to determine which applications you want to
 
 ## References
 * [What is Global Secure Access](https://learn.microsoft.com/en-us/entra/global-secure-access/overview-what-is-global-secure-access)
+* [Global Secure Access client overview](https://learn.microsoft.com/en-us/entra/global-secure-access/concept-clients)
 * [Cloud feature availability for commercial and US Government customers](https://learn.microsoft.com/en-us/azure/security/fundamentals/feature-availability)
 * [Log process flow: From raw data to risk assessment](https://learn.microsoft.com/en-us/defender-cloud-apps/set-up-cloud-discovery#supported-firewalls-and-proxies)
 * [Configure automatic log upload for continuous reports](https://learn.microsoft.com/en-us/defender-cloud-apps/discovery-docker)
