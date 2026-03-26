@@ -119,6 +119,9 @@ They should look like this when done: <BR>
 
 > Note: Even though we only selected 4 applications, there were 14 domains associated with the applications.
 
+Please work within your organization to determine which applications you want to block.
+> Note: Once the policy is created/updated, there is a delay when this will take effect. General rule of thumb is 15 minutes to an hour. 
+
 ## References
 * [What is Global Secure Access](https://learn.microsoft.com/en-us/entra/global-secure-access/overview-what-is-global-secure-access)
 * [Cloud feature availability for commercial and US Government customers](https://learn.microsoft.com/en-us/azure/security/fundamentals/feature-availability)
