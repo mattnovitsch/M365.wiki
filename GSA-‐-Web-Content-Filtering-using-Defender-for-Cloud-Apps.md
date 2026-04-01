@@ -179,3 +179,5 @@ A: I've tested GSA in Chrome, Edge, and Firefox
 * [Cloud feature availability for commercial and US Government customers](https://learn.microsoft.com/en-us/azure/security/fundamentals/feature-availability)
 * [Log process flow: From raw data to risk assessment](https://learn.microsoft.com/en-us/defender-cloud-apps/set-up-cloud-discovery#supported-firewalls-and-proxies)
 * [Configure automatic log upload for continuous reports](https://learn.microsoft.com/en-us/defender-cloud-apps/discovery-docker)
+* [Global Secure Access client for Android](https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-install-android-client)
+* [Global Secure Access client for iOS](https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-install-ios-client)
