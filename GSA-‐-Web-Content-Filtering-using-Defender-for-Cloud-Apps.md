@@ -2,6 +2,8 @@
 Since I heard the idea of using Global Secure Access (GSA) to block applications—potentially leveraging domains from Defender for Cloud Apps—I started exploring how to script this. After several roadblocks and some failed approaches, I was able to get a working script early this morning.
  
 The solution uses the Cloud Discovery API to generate a block script exported in Zscaler format. This allows the results to be held in memory and looped through the GSA API.
+
+If you need assistance with deployment of Microsoft 365 services you can put in a request for assistance at [Fast Track](http://www.microsoft.com/fasttrack). Fast Track can walk you through the process.
  
 What the solution covers
 * Customers who want to use Cloud Apps but do not have MDE in Active mode
@@ -46,6 +48,9 @@ China (21Vianet) | Not   supported
 
 ## Prerequisites
 * Defender for Cloud Apps - Cloud App Catalog - Applications marked as unsanctioned
+* For iOS and Android GSA, you will need to deploy Microsoft Defender for Endpoint.
+> Note: Deploying GSA on iOS and Android will allow you to use Web Content Filtering categorizes as well.
+
 
 ## Optional Configurations
 * Defender for Endpoint deployed in Active or Passive Mode
@@ -179,5 +184,8 @@ A: I've tested GSA in Chrome, Edge, and Firefox
 * [Cloud feature availability for commercial and US Government customers](https://learn.microsoft.com/en-us/azure/security/fundamentals/feature-availability)
 * [Log process flow: From raw data to risk assessment](https://learn.microsoft.com/en-us/defender-cloud-apps/set-up-cloud-discovery#supported-firewalls-and-proxies)
 * [Configure automatic log upload for continuous reports](https://learn.microsoft.com/en-us/defender-cloud-apps/discovery-docker)
+* [Microsoft Defender for Endpoint on Android](https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-endpoint-android)
 * [Global Secure Access client for Android](https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-install-android-client)
+* [Microsoft Defender for Endpoint on iOS](https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-endpoint-ios)
 * [Global Secure Access client for iOS](https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-install-ios-client)
+
