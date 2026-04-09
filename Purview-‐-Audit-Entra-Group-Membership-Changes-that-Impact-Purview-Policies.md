@@ -72,11 +72,30 @@ Output:
 5. Run the following command: `Add-RoleGroupMember -Identity "Compliance Administrator" -Member "Purview Automation App"`
 <img width="857" height="38" alt="image" src="https://github.com/user-attachments/assets/5429b45c-2b89-4df2-a64a-79af1695c86a" />
 
-
 ***
 
 ## Download and Edit Script
 1. Download [PurviewPolicyImpactedbyGroupChanges](https://github.com/mattnovitsch/M365/blob/main/Purview/PurviewPolicyImpactedbyGroupChanges-template.ps1)
 2. Open PurviewPolicyImpactedbyGroupChanges with your favorite script editor.
 > Note: I just use Notepad
-3. At the top of the script we have
+3. At the top of the script you will see the Config section, change the values accordingly:
+<img width="386" height="162" alt="image" src="https://github.com/user-attachments/assets/939000cd-0f99-40bc-910a-19cd91877d13" />
+* $TenantId     = Step 2 of [Entra Application Requirements](https://github.com/mattnovitsch/M365/wiki/Purview-%E2%80%90-Audit-Entra-Group-Membership-Changes-that-Impact-Purview-Policies#entra-application-requirements)
+* $ClientId     = Step 2 of [Entra Application Requirements](https://github.com/mattnovitsch/M365/wiki/Purview-%E2%80%90-Audit-Entra-Group-Membership-Changes-that-Impact-Purview-Policies#entra-application-requirements)
+* $ClientSecret = Step 5 of [Entra Application Requirements](https://github.com/mattnovitsch/M365/wiki/Purview-%E2%80%90-Audit-Entra-Group-Membership-Changes-that-Impact-Purview-Policies#entra-application-requirements)
+* $Thumbprint = Step 7 of [Entra Application Requirements](https://github.com/mattnovitsch/M365/wiki/Purview-%E2%80%90-Audit-Entra-Group-Membership-Changes-that-Impact-Purview-Policies#entra-application-requirements)
+* $Organization = Navigate to [Entra](https://entra.microsoft.com) > Domain Names > Custom domain names > Find the domain name that looks like <tenanname>.onmicrosoft.com
+
+4. Save script
+> You probably want to delete the word Template from the script.
+
+5. Open a PowerShell window.
+6. Run the script and your output should look like this:
+<img width="480" height="382" alt="image" src="https://github.com/user-attachments/assets/d0f19e7b-05a2-4497-ad98-e8201d39cf81" />
+
+You CSV should look like this:
+<img width="1646" height="362" alt="image" src="https://github.com/user-attachments/assets/40cd44f4-2703-4158-8c71-c344bf378316" />
+
+> Final note: since we are using certificate-based authentication, please remember to have the private key on the machine you are running this from.
+
+
