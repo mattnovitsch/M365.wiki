@@ -11,6 +11,8 @@ Output:
 * Entra Application
 * Defender XDR - Advanced Hunting
 
+***
+
 ## Defender for Cloud Apps Requirements
 1. Navigate to [Defender XDR](https://security.microsoft.com) > System > Settings > Cloud Apps > Connected Apps > App Connectors
 2. Check Microsoft 365 then click Edit Settings
@@ -18,6 +20,8 @@ Output:
 
 3. Check off all the boxes to get the data from Entra.
 <img width="1377" height="489" alt="image" src="https://github.com/user-attachments/assets/0f3b727a-ca4a-4287-a5d9-9ed451fa5504" />
+
+***
 
 ## Entra Application Requirements
 1. Navigate to [Entra](https://entra.microsoft.com) > App registrations > All Applications > New registration
@@ -52,4 +56,27 @@ Output:
 10. Grant Admin consent for your environment
 <img width="1278" height="395" alt="image" src="https://github.com/user-attachments/assets/4b9f4fb7-01eb-4bb1-9f04-fecf4488048a" />
 
+## Purview permissions for Registered Application - Create Service Principal in Exchange
+1. Run the following command: `Connect-ExchangeOnline`
+<img width="972" height="354" alt="image" src="https://github.com/user-attachments/assets/c074ac65-f3eb-4f2e-8490-44a2e60f220f" />
 
+2. Run the following command: `Get-MgServicePrincipal -Filter "appId eq '<APP_ID>'"`
+> Replace APP_ID with Client ID from step 2 of [Entra Application Requirements](https://github.com/mattnovitsch/M365/wiki/Purview-%E2%80%90-Audit-Entra-Group-Membership-Changes-that-Impact-Purview-Policies#entra-application-requirements)
+<img width="960" height="95" alt="image" src="https://github.com/user-attachments/assets/94743793-c0b2-4767-83a1-0121c12f1185" />
+
+3. Copy ID value
+4. Run the following command: `New-ServicePrincipal -AppId "<APP_ID>" -ObjectId "<OBJECT_ID>" -DisplayName "Purview Automation App"'
+> Replace APP_ID with Client ID from step 2 of [Entra Application Requirements](https://github.com/mattnovitsch/M365/wiki/Purview-%E2%80%90-Audit-Entra-Group-Membership-Changes-that-Impact-Purview-Policies#entra-application-requirements) and OBJECT_ID from step 3(ID Value).
+<img width="962" height="101" alt="image" src="https://github.com/user-attachments/assets/0b6d60cd-6504-4742-be60-4cf6402d8217" />
+
+5. Run the following command: `Add-RoleGroupMember -Identity "Compliance Administrator" -Member "Purview Automation App"`
+<img width="857" height="38" alt="image" src="https://github.com/user-attachments/assets/5429b45c-2b89-4df2-a64a-79af1695c86a" />
+
+
+***
+
+## Download and Edit Script
+1. Download [PurviewPolicyImpactedbyGroupChanges](https://github.com/mattnovitsch/M365/blob/main/Purview/PurviewPolicyImpactedbyGroupChanges-template.ps1)
+2. Open PurviewPolicyImpactedbyGroupChanges with your favorite script editor.
+> Note: I just use Notepad
+3. At the top of the script we have
