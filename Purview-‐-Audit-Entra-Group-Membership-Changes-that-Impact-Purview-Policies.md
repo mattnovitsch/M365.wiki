@@ -80,6 +80,7 @@ Output:
 > Note: I just use Notepad
 3. At the top of the script you will see the Config section, change the values accordingly:
 <img width="386" height="162" alt="image" src="https://github.com/user-attachments/assets/939000cd-0f99-40bc-910a-19cd91877d13" />
+
 * $TenantId     = Step 2 of [Entra Application Requirements](https://github.com/mattnovitsch/M365/wiki/Purview-%E2%80%90-Audit-Entra-Group-Membership-Changes-that-Impact-Purview-Policies#entra-application-requirements)
 * $ClientId     = Step 2 of [Entra Application Requirements](https://github.com/mattnovitsch/M365/wiki/Purview-%E2%80%90-Audit-Entra-Group-Membership-Changes-that-Impact-Purview-Policies#entra-application-requirements)
 * $ClientSecret = Step 5 of [Entra Application Requirements](https://github.com/mattnovitsch/M365/wiki/Purview-%E2%80%90-Audit-Entra-Group-Membership-Changes-that-Impact-Purview-Policies#entra-application-requirements)
