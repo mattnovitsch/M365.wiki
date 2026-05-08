@@ -14,5 +14,5 @@ Details User Report of Applications:
 * CloudApp-Discovery.Read.All
 <img width="1027" height="222" alt="image" src="https://github.com/user-attachments/assets/2ac2ace1-e313-4d5f-95a8-9ccd677a90a1" />
 
-## Deployment Steps
+## Disclaimer
 This script uses Client Secrets with limited Graph API Permissions meant for "Art of the Possible". Please feel free to update the Client Secret to your organizational requirements.
