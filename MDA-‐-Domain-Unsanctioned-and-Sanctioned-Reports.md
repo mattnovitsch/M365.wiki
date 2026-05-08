@@ -15,7 +15,7 @@ Sample of output from unsanctioned Report: <BR>
 * Tenant Name
 * Tenant Region
 > Note: The API is where you find the Tenant Name and Region. Please see screenshot below
-<img width="1633" height="866" alt="image" src="https://github.com/user-attachments/assets/6ebfbd61-d237-447e-a76e-6fc13f549a97" />
+<img width="1629" height="869" alt="image" src="https://github.com/user-attachments/assets/d63b389e-b5ad-4c2e-a328-46b57d43ab7b" />
 
 
 ## Script files:
