@@ -16,3 +16,6 @@ Details User Report of Applications:
 
 ## Disclaimer
 This script uses Client Secrets with limited Graph API Permissions meant for "Art of the Possible". Please feel free to update the Client Secret to your organizational requirements.
+
+## References
+* [Microsoft Defender for Cloud apps API](https://learn.microsoft.com/en-us/graph/api/resources/security-cloudappdiscovery-overview?view=graph-rest-beta)
