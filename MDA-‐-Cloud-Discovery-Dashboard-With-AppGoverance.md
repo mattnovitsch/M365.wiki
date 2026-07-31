@@ -72,3 +72,23 @@ AppGov-Permissions
 
 It should load as seen in the screenshots at the top. Enjoy!
 > Note: Since my lab is small, I have the data sets in MB, I did put in the tables GB columns you can use for larger data points.
+
+## References:
+* [Work with discovered apps via Graph API ](https://learn.microsoft.com/en-us/defender-cloud-apps/discovered-apps-api-graph)
+* [Manage Microsoft Entra applications and service principals using Microsoft Graph](https://learn.microsoft.com/graph/api/resources/applications-api-overview)
+* [List applications API](https://learn.microsoft.com/graph/api/application-list)
+* [servicePrincipal resource type](https://learn.microsoft.com/graph/api/resources/serviceprincipal)
+* [Get servicePrincipal](https://learn.microsoft.com/graph/api/serviceprincipal-get)
+* [oAuth2PermissionGrant resource type](https://learn.microsoft.com/graph/api/resources/oauth2permissiongrant)
+* [requiredResourceAccess resource type](https://learn.microsoft.com/graph/api/resources/requiredresourceaccess)
+* [appRole resource type](https://learn.microsoft.com/graph/api/resources/approle)
+* [List appRoleAssignments granted to a service principal](https://learn.microsoft.com/en-us/graph/api/serviceprincipal-list-approleassignments?view=graph-rest-1.0&tabs=http)
+* [List signIns API](https://learn.microsoft.com/graph/api/signin-list)
+* [Microsoft Entra audit logs API overview](https://learn.microsoft.com/en-us/graph/api/resources/azure-ad-auditlog-overview?view=graph-rest-1.0)
+* [Service principal sign-ins](https://learn.microsoft.com/entra/identity/monitoring-health/concept-service-principal-sign-ins)
+* [Non-interactive user sign-ins](https://learn.microsoft.com/entra/identity/monitoring-health/concept-noninteractive-sign-ins)
+* [Service principal sign-in activity report](https://learn.microsoft.com/graph/api/reportroot-list-serviceprincipalsigninactivities?view=graph-rest-beta)
+* [Microsoft Graph permissions reference](https://learn.microsoft.com/graph/permissions-reference)
+* [Client-credentials authentication](https://learn.microsoft.com/entra/identity-platform/v2-oauth2-client-creds-grant-flow)
+* [Microsoft Graph paging](https://learn.microsoft.com/graph/paging)
+* [Microsoft Graph query parameters](https://learn.microsoft.com/graph/query-parameters)
