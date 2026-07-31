@@ -1,5 +1,6 @@
 # Summary
 Looking at the data from Cloud Discovery inside Defender XDR is great way to get visibility on what applications your users are using throughout their workday. This is great to help determine what you want to allow and block. Taking this a step further with data security, you can look at the applications then use Purview to determine what sensitive files/data can be used with those applications. This dashboard is a view into what your users are using to help you make that determination. Please remember to follow your security teams best practices when deploying.
+
 CloudDiscovery-App
 <img width="1434" height="844" alt="image" src="https://github.com/user-attachments/assets/111e58e6-4c19-477f-bb1a-abf850032ab7" />
 
@@ -68,3 +69,5 @@ AppGov-Permissions
 
 4. You will get prompted for login, just hit connect. The secret will be your connection entity.
 <img width="697" height="270" alt="image" src="https://github.com/user-attachments/assets/438f24ff-ded5-4e7c-b139-44cd60025c85" />
+
+It should load as seen in the screenshots at the top. Enjoy
