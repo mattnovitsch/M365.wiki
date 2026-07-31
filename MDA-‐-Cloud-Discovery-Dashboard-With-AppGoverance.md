@@ -70,4 +70,5 @@ AppGov-Permissions
 4. You will get prompted for login, just hit connect. The secret will be your connection entity.
 <img width="697" height="270" alt="image" src="https://github.com/user-attachments/assets/438f24ff-ded5-4e7c-b139-44cd60025c85" />
 
-It should load as seen in the screenshots at the top. Enjoy
+It should load as seen in the screenshots at the top. Enjoy!
+> Note: Since my lab is small, I have the data sets in MB, I did put in the tables GB columns you can use for larger data points.
