@@ -1,6 +1,8 @@
 # Summary
 I want to start off and say this is test files and queries; however, please use caution when testing your environment. The tasks that are created are meant to be run daily like in a lab environment so alerts can trigger.
 
+**Please note this is NOT meant to be ran in a production environment.**
+
 This can be used to create samples of activities in your environment great for customer presentations or learning about different attacks that could happen. The following are what will be triggered:
 
 1. Network Protection
@@ -18,13 +20,12 @@ This can be used to create samples of activities in your environment great for c
 I added an OnDemandRun.ps1 to the labs.zip that will run all the scripts in a row so you don't have to wait for the scheduled tasks. If you run the OnDemandRun.ps1 file expect Defender to kick off Attack Disruption and disable the account you are using. It will also make a nice attack web.
 <img width="1593" height="869" alt="image" src="https://github.com/user-attachments/assets/41f938fa-2885-46a1-ab73-6f02ce1b7762" />
 
-
-**Please note this is NOT meant to be ran in a production environment.**
-
 ## Prerequisites
 * [Labs.zip](https://github.com/mattnovitsch/M365/blob/main/labs/Labs.zip)
 * Location: C:\tools\ folder
 * [ASR test tool](https://demo.wd.microsoft.com/Page/ASR2)
+
+**Please note this is NOT meant to be ran in a production environment.**
 
 ## Steps
 1. Download [Labs.zip](https://github.com/mattnovitsch/M365/blob/main/labs/Labs.zip)
